@@ -1,0 +1,5 @@
+outcome,predictor,OR,CI_95,p
+Opioid use,Pain score documented,2.66,2.49-2.85,7.0e-174
+Multimodal analgesia,Pain score documented,2.57,2.42-2.74,3.0e-188
+Treatment response documented,Pain score documented,1.35,1.27-1.45,2.5e-19
+Documentation bias,Among scored notes: severe pain,40.3%,n=2222/5519,descriptive

@@ -1,0 +1,75 @@
+{
+  "severity_distribution": {
+    "undocumented": 26484,
+    "severe": 2222,
+    "mild": 1917,
+    "moderate": 1380
+  },
+  "severity_mean": 5.389925711179561,
+  "severity_documented_pct": 17.245258257038405,
+  "location_distribution": {
+    "chest": 17496,
+    "abdomen": 14422,
+    "head": 9193,
+    "back": 5394,
+    "leg": 2752,
+    "neck": 1174,
+    "hip": 942,
+    "knee": 922,
+    "flank": 869,
+    "shoulder": 848,
+    "arm": 670,
+    "joint": 656,
+    "incisional": 564,
+    "pelvic": 219
+  },
+  "avg_locations_per_note": 1.7536168484204606,
+  "onset_distribution": {
+    "unknown": 25464,
+    "chronic": 3864,
+    "acute": 2258,
+    "postoperative": 417
+  },
+  "quality_distribution": {
+    "pressure": 13439,
+    "tingling": 2774,
+    "sharp": 2305,
+    "burning": 2083,
+    "cramping": 995,
+    "dull": 696,
+    "stabbing": 340,
+    "aching": 302,
+    "throbbing": 290,
+    "shooting": 250
+  },
+  "quality_documented_pct": 55.60103740274349,
+  "temporality_distribution": {
+    "unknown": 21252,
+    "improving": 7261,
+    "worsening": 2052,
+    "stable": 1267,
+    "fluctuating": 171
+  },
+  "radiation_documented_pct": 8.089866575008593,
+  "intervention_classes": {
+    "acetaminophen": 18526,
+    "opioid": 19475,
+    "nsaid": 18836,
+    "local_anesthetic": 2910,
+    "neuropathic": 6410,
+    "other": 986
+  },
+  "any_intervention_pct": 90.21966690622753,
+  "response_distribution": {
+    "not_documented": 18924,
+    "improved": 10999,
+    "worsened": 1777,
+    "unchanged": 303
+  },
+  "frequency_distribution": {
+    "unknown": 28957,
+    "episodic": 1434,
+    "intermittent": 1015,
+    "constant": 597
+  }
+}
