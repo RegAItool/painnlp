@@ -4,6 +4,7 @@ Step 1: Extract pain notes from partially downloaded MIMIC-IV discharge.csv.gz.
 Reads as many complete rows as possible from the gzip stream.
 """
 
+import argparse
 import csv
 import gzip
 import re
@@ -63,8 +64,13 @@ def extract_locations(text):
 
 
 def main():
-    gz_path = "/Users/reub0128/Desktop/mimic-iv-note/discharge.csv.gz"
-    output_path = Path("data/pain_notes_raw.parquet")
+    parser = argparse.ArgumentParser(description="Extract pain notes from partial MIMIC-IV discharge.csv.gz")
+    parser.add_argument("--input", type=str, required=True, help="Path to discharge.csv.gz")
+    parser.add_argument("--output", type=str, default="data/pain_notes_raw.parquet")
+    args = parser.parse_args()
+
+    gz_path = args.input
+    output_path = Path(args.output)
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
     print("Reading partial discharge.csv.gz ...")

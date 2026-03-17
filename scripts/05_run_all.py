@@ -34,7 +34,7 @@ def main():
     args = parser.parse_args()
 
     if args.figures_only:
-        run(["scripts/04_generate_figures.py"], "Step 4: Generate figures")
+        run(["scripts/04_multidim_figures_v2.py"], "Step 4: Generate figures")
         return
 
     # Step 1: Extract
@@ -52,12 +52,12 @@ def main():
         cmd.append("--use_gpt4")
     run(cmd, "Step 2: Create annotation sample")
 
-    # Step 3: Train & evaluate
-    run(["scripts/03_train_models.py", "--task", "all"],
-        "Step 3: Train models & evaluate")
+    # Step 3: Multi-dimensional extraction
+    run(["scripts/03_multidim_extraction.py", "--method", "rule"],
+        "Step 3: Multi-dimensional pain extraction")
 
     # Step 4: Figures
-    run(["scripts/04_generate_figures.py"],
+    run(["scripts/04_multidim_figures_v2.py"],
         "Step 4: Generate figures & tables")
 
     print("\n" + "="*60)
@@ -68,7 +68,6 @@ def main():
     print("  data/annotation_sample.csv     — annotated sample")
     print("  output/                        — results & tables")
     print("  figures/                       — publication figures")
-    print("  models/                        — trained BERT model")
 
 
 if __name__ == "__main__":

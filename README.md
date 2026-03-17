@@ -59,7 +59,7 @@ python scripts/05_run_all.py --mimic_path /path/to/mimic-iv-note/
 
 ```bash
 # 1. Extract pain-related notes from MIMIC-IV
-python scripts/01_extract_pain_notes.py --input /path/to/discharge.csv.gz
+python scripts/01_extract_pain_notes.py --mimic_path /path/to/mimic-iv/
 
 # 2. Multi-dimensional pain extraction
 python scripts/03_multidim_extraction.py --method rule --input data/pain_notes_raw.parquet
